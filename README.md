@@ -13,7 +13,8 @@ This framework is a **research prototype, not a validated clinical decision rule
 ## What this repository contains
 
 - **`src/OffCentorModel.jsx`** — React implementation of the full Bayesian probability chain with interactive sensitivity analysis sliders for the three prior-elicited gap parameters.
-- **`docs/manuscript.pdf`** — The medRxiv preprint (added at posting).
+- **`docs/manuscript.pdf`** — The medRxiv preprint.
+- **`docs/evidence-synthesis.pdf`** — Supporting evidence synthesis document (parameter source review).
 - **`docs/appendix-a.md`** — Mathematical specification and worked calculations, extracted from the manuscript supplement.
 
 ## Model structure
