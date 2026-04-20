@@ -1,0 +1,20 @@
+{
+  "name": "off-centor",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Interactive implementation of a proposed Bayesian framework for GAS pharyngitis probability estimation. Research prototype; not validated; not for clinical use.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
